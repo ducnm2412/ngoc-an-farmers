@@ -52,7 +52,7 @@ function Carousel({ slides }: { slides: Slide[] }) {
 
   return (
     <div
-      className="relative h-[480px] overflow-hidden rounded-2xl bg-cream sm:h-[420px] lg:h-full"
+      className="@container relative h-[480px] overflow-hidden rounded-2xl bg-cream sm:h-[420px] lg:h-full"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       aria-roledescription="carousel"
@@ -78,10 +78,10 @@ function Carousel({ slides }: { slides: Slide[] }) {
               style={{ objectPosition: s.position ?? "center" }}
             />
 
-            {/* Ô chữ nền kem ở góc dưới trái, chữ và nút nằm cùng một hàng, không đổ bóng */}
+            {/* Ô chữ kem trong mờ (kính mờ) ở góc dưới trái, chữ và nút cùng một hàng, không đổ bóng */}
             <div
               key={on ? "on" : "off"}
-              className={`absolute inset-x-4 bottom-16 flex flex-col items-start gap-4 rounded-2xl border border-white/70 bg-cream px-5 py-4 sm:right-auto sm:bottom-4 sm:max-w-[calc(100%-13rem)] sm:flex-row sm:items-center sm:gap-6 sm:px-6 lg:bottom-5 lg:left-5 ${
+              className={`absolute inset-x-4 bottom-4 flex flex-col items-start gap-4 rounded-2xl border border-white/60 bg-cream/75 px-5 py-4 backdrop-blur-md sm:right-auto sm:max-w-[calc(100%-2rem)] sm:flex-row sm:items-center sm:gap-6 sm:px-6 lg:bottom-5 lg:left-5 lg:max-w-[calc(100%-2.5rem)] ${
                 on ? "animate-rise" : ""
               }`}
             >
@@ -89,7 +89,7 @@ function Carousel({ slides }: { slides: Slide[] }) {
                 <p className="text-[11px] font-semibold tracking-[0.2em] uppercase md:text-xs" style={{ color: s.tone ?? "#a8592c" }}>
                   {s.eyebrow}
                 </p>
-                <h2 className="mt-1 font-display text-[1.5rem] leading-tight text-earth-dark md:text-[1.65rem]">{s.title}</h2>
+                <h2 className="mt-1 font-display text-[1.5rem] leading-tight text-earth-dark sm:text-[clamp(1.1rem,2.9cqw,1.75rem)] sm:whitespace-nowrap">{s.title}</h2>
                 {s.text && <p className="mt-1.5 max-w-md text-sm leading-relaxed text-ink/80">{s.text}</p>}
               </div>
               <Link
@@ -105,8 +105,8 @@ function Carousel({ slides }: { slides: Slide[] }) {
         );
       })}
 
-      {/* Điều khiển ở góc dưới phải, không đè lên chữ */}
-      <div className="absolute right-4 bottom-4 flex items-center gap-2 rounded-full bg-white/90 px-2 py-1.5">
+      {/* Điều khiển ở góc trên phải, không đè lên ô chữ */}
+      <div className="absolute top-4 right-4 flex items-center gap-2 rounded-full bg-white/90 px-2 py-1.5">
         <button type="button" onClick={() => go(-1)} className="rounded-full p-1 text-earth-dark hover:bg-cream" aria-label="Banner trước">
           <ChevronLeft className="size-4" />
         </button>
@@ -142,8 +142,8 @@ function PromoCard({ p }: { p: Promo }) {
         className="object-cover"
         style={{ objectPosition: p.position ?? "center" }}
       />
-      {/* Ô chữ nền kem ở góc dưới trái, tiêu đề và nút cùng một hàng, không đổ bóng */}
-      <div className="absolute bottom-3 left-3 flex max-w-[calc(100%-1.5rem)] items-center gap-3 rounded-xl border border-white/70 bg-cream py-2.5 pr-2.5 pl-4">
+      {/* Ô chữ kem trong mờ (kính mờ) ở góc dưới trái, tiêu đề và nút cùng một hàng, không đổ bóng */}
+      <div className="absolute bottom-3 left-3 flex max-w-[calc(100%-1.5rem)] items-center gap-3 rounded-xl border border-white/60 bg-cream/75 py-2.5 pr-2.5 pl-4 backdrop-blur-md">
         <div className="min-w-0">
           <h3 className="font-display text-base leading-snug xl:text-[1.1rem]" style={{ color: p.bg }}>
             {p.title}

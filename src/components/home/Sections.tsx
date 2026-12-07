@@ -24,9 +24,17 @@ export function CollectionSection({
     <section>
       <h2 className="mb-4 font-display text-3xl text-earth-dark md:text-4xl">{title}</h2>
       <div className="grid gap-2 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:grid-cols-[minmax(0,1.3fr)_minmax(0,4fr)]">
-        {/* Thẻ màu: chữ phía trên, ảnh tràn phần dưới — cao bằng hàng thẻ sản phẩm */}
-        <div className="@container flex flex-col overflow-hidden rounded-2xl text-white" style={{ background: color }}>
-          <div className="px-6 pt-6 pb-4">
+        {/* Thẻ màu: ảnh lớn (PNG đã xóa nền) nằm phía sau, chữ và nút đè lên trên */}
+        <div className="@container relative flex min-h-[24rem] flex-col overflow-hidden rounded-2xl text-white md:min-h-0" style={{ background: color }}>
+          <Image
+            src={cover}
+            alt=""
+            fill
+            quality={90}
+            sizes="(min-width: 1280px) 340px, (min-width: 768px) 33vw, 100vw"
+            className="origin-bottom scale-110 object-contain object-bottom"
+          />
+          <div className="relative px-6 pt-6 pb-4">
             <p className="overflow-hidden font-display text-[clamp(1rem,7cqw,1.75rem)] leading-tight text-ellipsis whitespace-nowrap">{title}</p>
             <p className="mt-1 overflow-hidden text-sm text-ellipsis whitespace-nowrap text-cream/90">{slogan}</p>
             <Link
@@ -35,17 +43,6 @@ export function CollectionSection({
             >
               Xem tất cả <ChevronRight className="size-4" />
             </Link>
-          </div>
-          {/* Ảnh đã xóa nền (PNG trong suốt) — hiện trọn, không cắt, nằm trên nền màu */}
-          <div className="relative mx-4 mb-4 min-h-56 flex-1 md:min-h-40">
-            <Image
-              src={cover}
-              alt=""
-              fill
-              quality={90}
-              sizes="(min-width: 1280px) 320px, (min-width: 768px) 33vw, 100vw"
-              className="object-contain object-center"
-            />
           </div>
         </div>
 

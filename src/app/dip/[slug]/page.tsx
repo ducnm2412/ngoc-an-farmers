@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { byOccasion, getOccasion, OCCASIONS, toSummary } from "@/lib/catalog";
 import { Breadcrumb } from "@/components/layout/Breadcrumb";
 import { CategoryBrowser } from "@/components/product/CategoryBrowser";
+import { CatalogShell, EmptyState } from "@/components/product/CatalogLayout";
+import { OccasionAside, occasionCover } from "@/components/product/OccasionAside";
 
 type Params = Promise<{ slug: string }>;
 
@@ -23,24 +24,26 @@ export default async function OccasionPage({ params }: { params: Params }) {
   const occ = getOccasion((await params).slug);
   if (!occ) notFound();
   const products = byOccasion(occ.slug).map(toSummary);
+  const title = `Hoa & quà dịp ${occ.name}`;
+
   return (
     <div className="mx-auto max-w-7xl px-4 py-6">
       <Breadcrumb items={[{ label: "Quà theo dịp", href: "/dip" }, { label: occ.name }]} />
-      <h1 className="mt-4 font-display text-3xl text-earth-dark">Hoa & quà dịp {occ.name}</h1>
-      <div className="mt-4 mb-6 flex flex-wrap gap-2">
-        {OCCASIONS.map((o) => (
-          <Link
-            key={o.slug}
-            href={`/dip/${o.slug}`}
-            className={`rounded-full border px-3.5 py-1.5 text-[13px] font-medium ${
-              o.slug === occ.slug ? "border-clay bg-clay text-white" : "border-line bg-white text-earth-dark hover:border-clay"
-            }`}
-          >
-            {o.name}
-          </Link>
-        ))}
-      </div>
-      <CategoryBrowser products={products} occasions={[]} showVietnamToggle={false} />
+      <CatalogShell
+        banner={{
+          eyebrow: "Quà theo dịp",
+          title,
+          slogan: `Hoa, trái cây và giỏ quà chọn sẵn cho dịp ${occ.name}`,
+          cover: occasionCover(occ.slug),
+        }}
+        aside={<OccasionAside active={occ.slug} />}
+      >
+        {products.length > 0 ? (
+          <CategoryBrowser products={products} occasions={[]} showVietnamToggle={false} />
+        ) : (
+          <EmptyState title={occ.name} back={{ href: "/dip", label: "Xem quà theo dịp" }} />
+        )}
+      </CatalogShell>
     </div>
   );
 }

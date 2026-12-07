@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import type { Occasion, ProductSummary } from "@/lib/types";
-import { ProductCard } from "./ProductCard";
+import { ProductTile } from "./ProductCard";
 
 const PAGE = 24;
 type Sort = "default" | "price-asc" | "price-desc" | "name";
@@ -37,7 +37,7 @@ export function CategoryBrowser({
   }, [products, occ, vnOnly, sort]);
 
   const chip = (active: boolean) =>
-    `rounded-full border px-3.5 py-1.5 text-[13px] font-medium transition ${
+    `shrink-0 rounded-full border px-3.5 py-1.5 text-[13px] font-medium whitespace-nowrap transition ${
       active ? "border-clay bg-clay text-white" : "border-line bg-white text-earth-dark hover:border-clay hover:text-clay"
     }`;
 
@@ -45,8 +45,9 @@ export function CategoryBrowser({
     <div>
       <div className="mb-4 flex flex-col gap-3 rounded-xl border border-line bg-white p-3 lg:flex-row lg:items-center">
         {available.length > 0 && (
-          <div className="flex flex-1 flex-wrap items-center gap-2">
-            <span className="mr-1 text-sm font-semibold text-muted">Theo dịp:</span>
+          // Điện thoại: một hàng cuộn ngang (ẩn thanh cuộn); máy tính: xuống dòng như cũ
+          <div className="no-scrollbar -mx-3 flex min-w-0 flex-1 items-center gap-2 overflow-x-auto px-3 lg:mx-0 lg:flex-wrap lg:overflow-visible lg:px-0">
+            <span className="mr-1 shrink-0 text-sm font-semibold whitespace-nowrap text-muted">Theo dịp:</span>
             <button type="button" className={chip(occ === null)} onClick={() => { setOcc(null); setLimit(PAGE); }}>
               Tất cả
             </button>
@@ -86,9 +87,9 @@ export function CategoryBrowser({
 
       <p className="mb-3 text-sm text-muted">{list.length} sản phẩm</p>
 
-      <div className="grid grid-cols-2 gap-px p-px sm:grid-cols-3 xl:grid-cols-4">
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 xl:grid-cols-4">
         {list.slice(0, limit).map((p, i) => (
-          <ProductCard key={p.id} p={p} eager={i < 4} />
+          <ProductTile key={p.id} p={p} eager={i < 4} />
         ))}
       </div>
 

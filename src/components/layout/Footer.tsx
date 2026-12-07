@@ -136,7 +136,7 @@ export function Footer() {
       </div>
       <div className="border-t border-white/10">
         <p className="mx-auto max-w-7xl px-4 py-4 text-xs text-cream/60">
-          © 2026 Ngọc An Farmers Market. Bản demo — hình ảnh minh họa, giá tham khảo; shop xác nhận giá khi chốt đơn.
+          © 2026 Ngọc An Farmers Market.
         </p>
       </div>
     </footer>
