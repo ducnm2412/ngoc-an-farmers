@@ -1,0 +1,480 @@
+{
+  "nhom": "Phân bón, giá thể, chậu, đất trồng",
+  "ngay_thu_thap": "2026-12-07",
+  "nguon_gia": "Thế Giới Cây Cảnh Sài Gòn (thegioicaycanhsaigon.com)",
+  "ghi_chu": "Giá lấy từ trang sản phẩm tại ngày thu thập. Ảnh trong thư mục anh/ lấy từ Wikimedia Commons, không có logo; là ảnh minh họa loại sản phẩm, không phải ảnh sản phẩm của shop. Một số sản phẩm dùng chung ảnh. Ảnh CC BY/CC BY-SA cần ghi tác giả và giấy phép khi đăng lại (xem nguon_anh).",
+  "san_pham": [
+    {
+      "nhom": "Phân bón",
+      "ten": "Phân hữu cơ viên 1kg",
+      "gia": 80000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "80.000 đ",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển và VAT",
+      "quy_cach": "Bịch 1kg; xuất xứ Australia",
+      "mo_ta": "Phân hữu cơ dạng viên đã qua xử lý, bổ sung mùn, chất hữu cơ và vi sinh vật giúp đất tơi xốp, phì nhiêu hơn. Dùng cho rau và cây cảnh.",
+      "nguon": "https://thegioicaycanhsaigon.com/phan-trong-bon-cay/phan-huu-co-vien-bich-1kg.html",
+      "anh": [
+        "anh/phan-huu-co-vien.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/phan-huu-co-vien.jpg",
+          "tac_gia": "RolfSr",
+          "giay_phep": "CC BY-SA 4.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Schafwolldünger_Pellets_Schäfer.jpg"
+        }
+      ]
+    },
+    {
+      "nhom": "Phân bón",
+      "ten": "Phân NPK phát triển toàn diện 1kg",
+      "gia": 80000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "80.000 đ",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển và VAT",
+      "quy_cach": "Gói 1kg; xuất xứ Việt Nam",
+      "mo_ta": "Phân hạt NPK cung cấp đa, trung, vi lượng giúp cây ra rễ, đâm chồi, ra lá nhanh và hồi phục sau cắt tỉa.",
+      "nguon": "https://thegioicaycanhsaigon.com/phan-trong-bon-cay/phan-npk-phat-trien-toan-dien-1kg.html",
+      "anh": [
+        "anh/phan-npk.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/phan-npk.jpg",
+          "tac_gia": "Wee Hong",
+          "giay_phep": "CC BY-SA 4.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Compound_fertiliser.jpg"
+        }
+      ]
+    },
+    {
+      "nhom": "Phân bón",
+      "ten": "Phân NPK kích thích ra hoa đậu trái 1kg",
+      "gia": 80000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "80.000 đ",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển và VAT",
+      "quy_cach": "Gói 1kg; xuất xứ Việt Nam",
+      "mo_ta": "Phân hạt NPK công thức hỗ trợ cây ra hoa và đậu trái, đồng thời bổ sung dinh dưỡng đa – vi lượng cho cây phát triển.",
+      "nguon": "https://thegioicaycanhsaigon.com/phan-trong-bon-cay/phan-npk-kich-thich-ra-hoa-dau-trai.html",
+      "anh": [
+        "anh/phan-npk.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/phan-npk.jpg",
+          "tac_gia": "Wee Hong",
+          "giay_phep": "CC BY-SA 4.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Compound_fertiliser.jpg"
+        }
+      ]
+    },
+    {
+      "nhom": "Phân bón",
+      "ten": "Phân trùn quế bịch 1kg",
+      "gia": 40000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "40.000 đ",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển và VAT",
+      "quy_cach": "Bịch 1kg; xuất xứ Việt Nam",
+      "mo_ta": "Phân hữu cơ tự nhiên từ trùn quế, an toàn, giàu dinh dưỡng; giúp cân bằng pH, làm đất tơi xốp, kích thích ra rễ, ra cành và ra hoa.",
+      "nguon": "https://thegioicaycanhsaigon.com/phan-trong-bon-cay/phan-trun-que-bich-1kg.html",
+      "anh": [
+        "anh/phan-trun-que.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/phan-trun-que.jpg",
+          "tac_gia": "Renatotcm",
+          "giay_phep": "CC BY-SA 4.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Sifted_vermicompost_vermicast.png"
+        }
+      ]
+    },
+    {
+      "nhom": "Phân bón",
+      "ten": "Phân bò khô bao 35dm3",
+      "gia": 70000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "70.000 đ",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển và VAT",
+      "quy_cach": "Bao 35dm3",
+      "mo_ta": "Phân hữu cơ quen thuộc giúp cây sinh trưởng tốt và cải tạo lại đất trồng lâu năm đã bạc màu; thân thiện môi trường hơn phân hóa học.",
+      "nguon": "https://thegioicaycanhsaigon.com/phan-trong-bon-cay/phan-bo-kho.html",
+      "anh": [
+        "anh/phan-bo-kho.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/phan-bo-kho.jpg",
+          "tac_gia": "Vis M",
+          "giay_phep": "CC BY-SA 4.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Cow_dung_as_manure.jpg"
+        }
+      ]
+    },
+    {
+      "nhom": "Giá thể",
+      "ten": "Sỏi đất nung 1kg size 15-25mm",
+      "gia": 30000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "30.000 đ/kg (nguyên bao 50dm3: 490.000 đ)",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển",
+      "quy_cach": "Hạt 15–25mm; bao 50dm3 nặng khoảng 25–28kg",
+      "mo_ta": "Sỏi nhẹ làm từ đất sét nung, dùng làm giá thể trồng lan, cây cảnh, rau thủy canh hoặc rải mặt chậu.",
+      "nguon": "https://thegioicaycanhsaigon.com/phan-trong-bon-cay/soi-dat-nung-size-15-25mm.html",
+      "anh": [
+        "anh/soi-dat-nung.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/soi-dat-nung.jpg",
+          "tac_gia": "Lucis",
+          "giay_phep": "CC BY-SA 3.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Hydroton.jpg"
+        }
+      ]
+    },
+    {
+      "nhom": "Giá thể",
+      "ten": "Xơ dừa bao 45dm3",
+      "gia": 65000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "65.000 đ",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển và VAT",
+      "quy_cach": "Bao 45dm3",
+      "mo_ta": "Mùn xơ từ vỏ dừa xay nhỏ; phủ mặt chống nóng, chống xói mòn, trộn đất để giữ ẩm, tăng độ tơi xốp và kích thích ra rễ. Nên dùng loại đã xử lý chát.",
+      "nguon": "https://thegioicaycanhsaigon.com/phan-trong-bon-cay/xo-dua.html",
+      "anh": [
+        "anh/xo-dua.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/xo-dua.jpg",
+          "tac_gia": "xem trang nguồn",
+          "giay_phep": "CC BY-SA 4.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Coconut_coir_fibres_peat_ropework_Philippines11.jpg"
+        }
+      ]
+    },
+    {
+      "nhom": "Giá thể",
+      "ten": "Tro trấu bao 40dm3",
+      "gia": 45000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "45.000 đ",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển và VAT",
+      "quy_cach": "Bao 40dm3",
+      "mo_ta": "Trấu hun/đốt dùng phối trộn với mụn xơ dừa, đất sạch hoặc phân bò làm giá thể trồng và ươm cây; có thể thay đất khi trồng rau, cây cảnh.",
+      "nguon": "https://thegioicaycanhsaigon.com/phan-trong-bon-cay/tro-trau.html",
+      "anh": [
+        "anh/tro-trau.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/tro-trau.jpg",
+          "tac_gia": "Komoro no kaze",
+          "giay_phep": "CC BY-SA 4.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:モミガラくん炭づくり.jpg"
+        }
+      ]
+    },
+    {
+      "nhom": "Giá thể",
+      "ten": "Phân tro trấu trộn xơ dừa bao 40dm3",
+      "gia": 45000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "45.000 đ",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển và VAT",
+      "quy_cach": "Bao 40dm3",
+      "mo_ta": "Hỗn hợp tro trấu và xơ dừa đã trộn và xử lý sẵn, dùng trồng cây cảnh và rau ngay mà không cần phối thêm phụ gia.",
+      "nguon": "https://thegioicaycanhsaigon.com/phan-trong-bon-cay/phan-tro-trau-tron-xo-dua.html",
+      "anh": [
+        "anh/vo-trau.jpg",
+        "anh/xo-dua.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/vo-trau.jpg",
+          "tac_gia": "Nick Hubbard",
+          "giay_phep": "CC BY 2.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Rice_hulls_(5142989621).jpg"
+        },
+        {
+          "file": "anh/xo-dua.jpg",
+          "tac_gia": "xem trang nguồn",
+          "giay_phep": "CC BY-SA 4.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Coconut_coir_fibres_peat_ropework_Philippines11.jpg"
+        }
+      ]
+    },
+    {
+      "nhom": "Giá thể",
+      "ten": "Giá thể đất trồng mai 50dm3",
+      "gia": 85000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "85.000 đ",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển và VAT",
+      "quy_cach": "Bao 50dm3, nặng 15–20kg; xuất xứ Việt Nam",
+      "mo_ta": "Đất hỗn hợp chuyên dùng để trồng, dưỡng mai vàng khi mới lên chậu, thay chậu hoặc thay đất mới.",
+      "nguon": "https://thegioicaycanhsaigon.com/phan-trong-bon-cay/gia-the-dat-trong-mai-50dm3.html",
+      "anh": [
+        "anh/dat-sach-gia-the.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/dat-sach-gia-the.jpg",
+          "tac_gia": "M Tullottes",
+          "giay_phep": "Public domain",
+          "nguon": "https://commons.wikimedia.org/wiki/File:HandsInSoil.jpg"
+        }
+      ]
+    },
+    {
+      "nhom": "Đất trồng",
+      "ten": "Đất sạch bao 20dm3",
+      "gia": 40000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "40.000 đ",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển và VAT",
+      "quy_cach": "Bao 20dm3, nặng 7–15kg; xuất xứ Việt Nam",
+      "mo_ta": "Đất hỗn hợp đã qua xử lý để trồng cây kiểng, cây ăn trái, đặc biệt phù hợp trồng rau tại nhà.",
+      "nguon": "https://thegioicaycanhsaigon.com/phan-trong-bon-cay/dat-sach-tribat-bao-20dm3.html",
+      "anh": [
+        "anh/dat-sach-gia-the.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/dat-sach-gia-the.jpg",
+          "tac_gia": "M Tullottes",
+          "giay_phep": "Public domain",
+          "nguon": "https://commons.wikimedia.org/wiki/File:HandsInSoil.jpg"
+        }
+      ]
+    },
+    {
+      "nhom": "Đất trồng",
+      "ten": "Đất sạch bao 50dm3",
+      "gia": 70000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "70.000 đ",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển và VAT",
+      "quy_cach": "Bao 50dm3, nặng 15–20kg; xuất xứ Việt Nam",
+      "mo_ta": "Đất hỗn hợp đã qua xử lý, bao lớn cho trồng cây kiểng, cây ăn trái và rau tại nhà.",
+      "nguon": "https://thegioicaycanhsaigon.com/phan-trong-bon-cay/dat-sach-tribat-bao-50dm3.html",
+      "anh": [
+        "anh/dat-sach-gia-the.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/dat-sach-gia-the.jpg",
+          "tac_gia": "M Tullottes",
+          "giay_phep": "Public domain",
+          "nguon": "https://commons.wikimedia.org/wiki/File:HandsInSoil.jpg"
+        }
+      ]
+    },
+    {
+      "nhom": "Đất trồng",
+      "ten": "Phân trồng cây hỗn hợp bao 40dm3",
+      "gia": 55000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "55.000 đ",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển và VAT",
+      "quy_cach": "Bao 40dm3",
+      "mo_ta": "Hỗn hợp đất – phân đã trộn và xử lý sẵn, thay thế đất trồng với đủ dinh dưỡng cho cây cảnh và rau.",
+      "nguon": "https://thegioicaycanhsaigon.com/phan-trong-bon-cay/phan-trong-cay-hon-hop.html",
+      "anh": [
+        "anh/dat-sach-gia-the.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/dat-sach-gia-the.jpg",
+          "tac_gia": "M Tullottes",
+          "giay_phep": "Public domain",
+          "nguon": "https://commons.wikimedia.org/wiki/File:HandsInSoil.jpg"
+        }
+      ]
+    },
+    {
+      "nhom": "Chậu",
+      "ten": "Chậu sứ trơn để bàn D13H13",
+      "gia": 90000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "90.000 đ",
+      "ghi_chu_gia": "",
+      "quy_cach": "Đường kính 13cm, cao 13cm; men trắng; xuất xứ Việt Nam",
+      "mo_ta": "Chậu sứ trắng để bàn, miệng vừa, hợp với cây để bàn cỡ lớn như trạng nguyên, hồng môn, lan chi, ngọc ngân.",
+      "nguon": "https://thegioicaycanhsaigon.com/chau-canh-cac-loai/chau-de-ban/chau-su-tron-de-ban-d13h13.html",
+      "anh": [
+        "anh/chau-su-de-ban.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/chau-su-de-ban.jpg",
+          "tac_gia": "Mailiksr",
+          "giay_phep": "CC BY-SA 4.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Three-green-assorted-plants-in-white-ceramic-pots-776656.jpg"
+        }
+      ]
+    },
+    {
+      "nhom": "Chậu",
+      "ten": "Chậu sứ trắng trơn",
+      "gia": 320000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "320.000 đ (size nhỏ D33H47); size trung D40H50: 450.000 đ",
+      "ghi_chu_gia": "",
+      "quy_cach": "Size nhỏ D33 x H47cm; size trung D40 x H50cm; xuất xứ Trung Quốc",
+      "mo_ta": "Chậu sứ men trắng bóng, dáng thon gọn, sang trọng; hợp trồng ngũ gia bì, lưỡi hổ, kim tiền.",
+      "nguon": "https://thegioicaycanhsaigon.com/chau-canh-cac-loai/chau-su/chau-su-trang-tron-d35h45.html",
+      "anh": [
+        "anh/chau-su-trang.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/chau-su-trang.jpg",
+          "tac_gia": "Bhullargraphic",
+          "giay_phep": "CC BY-SA 4.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Modern_faux_plant_in_white_pot_on_a_kitchen_countertop,_enhancing_decor.jpg"
+        }
+      ],
+      "bien_the": [
+        {
+          "size": "D33H47",
+          "gia": 320000
+        },
+        {
+          "size": "D40H50",
+          "gia": 450000
+        }
+      ]
+    },
+    {
+      "nhom": "Chậu",
+      "ten": "Chậu nhựa tròn đỏ",
+      "gia": 90000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "Từ 90.000 đ (size 380) đến 230.000 đ (size 680)",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển",
+      "quy_cach": "4 size: 380, 480, 600, 680; xuất xứ Việt Nam",
+      "mo_ta": "Chậu nhựa đỏ dùng trồng mai, cúc, hoa kiểng; nhẹ, dễ di chuyển và bảo quản.",
+      "nguon": "https://thegioicaycanhsaigon.com/chau-canh-cac-loai/chau-nhua/chau-nhua-tron-do.html",
+      "anh": [
+        "anh/chau-do.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/chau-do.jpg",
+          "tac_gia": "Michelangelo-36",
+          "giay_phep": "Public domain",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Maceta.jpg"
+        }
+      ],
+      "bien_the": [
+        {
+          "size": "380",
+          "gia": 90000
+        },
+        {
+          "size": "480",
+          "gia": 140000
+        },
+        {
+          "size": "600",
+          "gia": 190000
+        },
+        {
+          "size": "680",
+          "gia": 230000
+        }
+      ]
+    },
+    {
+      "nhom": "Chậu",
+      "ten": "Chậu nhựa gân sọc",
+      "gia": 120000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "120.000 đ (giá niêm yết); bảng size trên trang: 100.000 – 300.000 đ",
+      "ghi_chu_gia": "Chưa gồm phí vận chuyển và đĩa lót. Giá niêm yết và bảng size trên trang không khớp, nên hỏi lại shop.",
+      "quy_cach": "Size 24x29, 27x34, 32x40, 41x49cm; xuất xứ Việt Nam",
+      "mo_ta": "Chậu nhựa bóng có gân nổi, giá rẻ hơn chậu sứ nhưng vẫn đẹp, dùng trồng cây cảnh nhiều cỡ.",
+      "nguon": "https://thegioicaycanhsaigon.com/chau-canh-cac-loai/chau-nhua/chau-nhua-gan-soc-d32h40.html",
+      "anh": [
+        "anh/chau-nhua-den.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/chau-nhua-den.jpg",
+          "tac_gia": "Theornamentalist",
+          "giay_phep": "CC BY-SA 3.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Wikibooks_planting-pots_(cropped,_plastic_type).jpg"
+        }
+      ],
+      "bien_the": [
+        {
+          "size": "24x29cm",
+          "gia": 100000
+        },
+        {
+          "size": "27x34cm",
+          "gia": 150000
+        },
+        {
+          "size": "32x40cm",
+          "gia": 200000
+        },
+        {
+          "size": "41x49cm",
+          "gia": 300000
+        }
+      ]
+    },
+    {
+      "nhom": "Chậu",
+      "ten": "Chậu xi măng đá mài tròn xám D23H27",
+      "gia": 250000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "250.000 đ (giá gốc 280.000 đ)",
+      "ghi_chu_gia": "",
+      "quy_cach": "Cao 27cm; miệng 23cm; bụng 30cm; màu xám đá mài",
+      "mo_ta": "Chậu làm từ xi măng, lưới fiber, sợi nano, cát và phụ gia chống thấm; bề mặt đá mài, bền chắc.",
+      "nguon": "https://thegioicaycanhsaigon.com/chau-canh-cac-loai/chau-xi-mang-da-mai/chau-xi-mang-da-mai-tron-xam-d23h27.html",
+      "anh": [
+        "anh/chau-xi-mang-da-mai.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/chau-xi-mang-da-mai.jpg",
+          "tac_gia": "Tony Webster",
+          "giay_phep": "CC BY 2.0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Big_Concrete_Planters_(53816879695).jpg"
+        }
+      ],
+      "gia_goc": 280000
+    },
+    {
+      "nhom": "Chậu",
+      "ten": "Chậu bầu composite D32H50",
+      "gia": 1400000,
+      "don_vi_tien": "VND",
+      "gia_hien_thi": "1.400.000 đ",
+      "ghi_chu_gia": "Đã gồm vận chuyển nội thành TP.HCM",
+      "quy_cach": "Đường kính 32cm, cao 50cm; màu trắng, đen, xanh, đỏ hoặc đặt màu",
+      "mo_ta": "Chậu composite dáng bầu (giọt nước) nhập khẩu từ Nhật Bản, nhận đặt màu theo yêu cầu.",
+      "nguon": "https://thegioicaycanhsaigon.com/chau-canh-cac-loai/chau-composite/chau-bau-composite-d32h50.html",
+      "anh": [
+        "anh/chau-composite-minh-hoa.jpg"
+      ],
+      "nguon_anh": [
+        {
+          "file": "anh/chau-composite-minh-hoa.jpg",
+          "tac_gia": "Tomwsulcer",
+          "giay_phep": "CC0",
+          "nguon": "https://commons.wikimedia.org/wiki/File:Plants_in_a_large_outdoor_pot_at_National_Harbor_in_Maryland.JPG"
+        }
+      ]
+    }
+  ]
+}
